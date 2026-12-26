@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# EEG datasets
+data/raw/
+data/interim/
+data/processed/
+*.edf
+
+# Trained models
+artifacts/models/
+*.pt
+*.pth
+*.pkl
+
+# Frontend
+node_modules/
+.next/
+
+# IDE
+.vscode/
+.idea/
